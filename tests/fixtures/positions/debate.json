@@ -1,0 +1,3636 @@
+{
+  "tables": {
+    "meeting": [
+      {
+        "n": 1
+      },
+      {
+        "n": 2
+      },
+      {
+        "n": 3
+      }
+    ],
+    "person": [
+      {
+        "id": "a",
+        "name": "A",
+        "role": "member"
+      },
+      {
+        "id": "b",
+        "name": "B",
+        "role": "member"
+      },
+      {
+        "id": "c",
+        "name": "C",
+        "role": "member"
+      },
+      {
+        "id": "d",
+        "name": "D",
+        "role": "member"
+      },
+      {
+        "id": "clerk",
+        "name": "Clerk",
+        "role": "secretariat"
+      }
+    ],
+    "presence": [
+      {
+        "meeting": 1,
+        "person_id": "a",
+        "kind": "present"
+      },
+      {
+        "meeting": 1,
+        "person_id": "b",
+        "kind": "present"
+      },
+      {
+        "meeting": 1,
+        "person_id": "c",
+        "kind": "present"
+      },
+      {
+        "meeting": 1,
+        "person_id": "d",
+        "kind": "present"
+      },
+      {
+        "meeting": 2,
+        "person_id": "a",
+        "kind": "present"
+      },
+      {
+        "meeting": 2,
+        "person_id": "b",
+        "kind": "present"
+      },
+      {
+        "meeting": 2,
+        "person_id": "c",
+        "kind": "present"
+      },
+      {
+        "meeting": 3,
+        "person_id": "a",
+        "kind": "present"
+      },
+      {
+        "meeting": 3,
+        "person_id": "b",
+        "kind": "present"
+      },
+      {
+        "meeting": 3,
+        "person_id": "c",
+        "kind": "present"
+      },
+      {
+        "meeting": 3,
+        "person_id": "d",
+        "kind": "present"
+      }
+    ],
+    "segment": [
+      {
+        "id": "s1.01",
+        "meeting": 1,
+        "ord": 1
+      },
+      {
+        "id": "s1.02",
+        "meeting": 1,
+        "ord": 2
+      },
+      {
+        "id": "s1.03",
+        "meeting": 1,
+        "ord": 3
+      },
+      {
+        "id": "s1.04",
+        "meeting": 1,
+        "ord": 4
+      },
+      {
+        "id": "s1.05",
+        "meeting": 1,
+        "ord": 5
+      },
+      {
+        "id": "s1.06",
+        "meeting": 1,
+        "ord": 6
+      },
+      {
+        "id": "s2.01",
+        "meeting": 2,
+        "ord": 7
+      },
+      {
+        "id": "s2.02",
+        "meeting": 2,
+        "ord": 8
+      },
+      {
+        "id": "s2.03",
+        "meeting": 2,
+        "ord": 9
+      },
+      {
+        "id": "s2.04",
+        "meeting": 2,
+        "ord": 10
+      },
+      {
+        "id": "s2.05",
+        "meeting": 2,
+        "ord": 11
+      },
+      {
+        "id": "s2.06",
+        "meeting": 2,
+        "ord": 12
+      },
+      {
+        "id": "s3.01",
+        "meeting": 3,
+        "ord": 13
+      },
+      {
+        "id": "s3.02",
+        "meeting": 3,
+        "ord": 14
+      },
+      {
+        "id": "s3.03",
+        "meeting": 3,
+        "ord": 15
+      },
+      {
+        "id": "s3.04",
+        "meeting": 3,
+        "ord": 16
+      },
+      {
+        "id": "s3.05",
+        "meeting": 3,
+        "ord": 17
+      },
+      {
+        "id": "s3.06",
+        "meeting": 3,
+        "ord": 18
+      }
+    ],
+    "proposition": [
+      {
+        "id": "p1",
+        "issue_id": "iss.one",
+        "text_en": "Proposition 1",
+        "text_fr": "Proposition française 1",
+        "rivals": [
+          "p2"
+        ],
+        "parent": null,
+        "article_ref": "S3.a1",
+        "first_meeting": 1,
+        "last_meeting": 3,
+        "sources": [
+          {
+            "person_id": "a",
+            "seg_id": "s1.01",
+            "quote": "I propose this."
+          }
+        ],
+        "addressed_in": [
+          "s1.01",
+          "s2.01",
+          "s3.01"
+        ]
+      },
+      {
+        "id": "p2",
+        "issue_id": "iss.one",
+        "text_en": "Proposition 2",
+        "text_fr": "Proposition française 2",
+        "rivals": [],
+        "parent": null,
+        "article_ref": "S1.c1.a2",
+        "first_meeting": 1,
+        "last_meeting": 3,
+        "sources": [
+          {
+            "person_id": "a",
+            "seg_id": "s1.01",
+            "quote": "I propose this."
+          }
+        ],
+        "addressed_in": [
+          "s1.02",
+          "s2.02",
+          "s3.02"
+        ]
+      },
+      {
+        "id": "p3",
+        "issue_id": "iss.one",
+        "text_en": "Proposition 3",
+        "text_fr": "Proposition française 3",
+        "rivals": [],
+        "parent": "p1",
+        "article_ref": null,
+        "first_meeting": 1,
+        "last_meeting": 3,
+        "sources": [
+          {
+            "person_id": "a",
+            "seg_id": "s1.01",
+            "quote": "I propose this."
+          }
+        ],
+        "addressed_in": [
+          "s1.03",
+          "s2.03",
+          "s3.03"
+        ]
+      },
+      {
+        "id": "p4",
+        "issue_id": "iss.two",
+        "text_en": "Proposition 4",
+        "text_fr": "Proposition française 4",
+        "rivals": [],
+        "parent": null,
+        "article_ref": null,
+        "first_meeting": 1,
+        "last_meeting": 3,
+        "sources": [
+          {
+            "person_id": "a",
+            "seg_id": "s1.01",
+            "quote": "I propose this."
+          }
+        ],
+        "addressed_in": [
+          "s1.04",
+          "s2.04",
+          "s3.04"
+        ]
+      },
+      {
+        "id": "p5",
+        "issue_id": "iss.two",
+        "text_en": "Proposition 5",
+        "text_fr": "Proposition française 5",
+        "rivals": [],
+        "parent": null,
+        "article_ref": null,
+        "first_meeting": 1,
+        "last_meeting": 3,
+        "sources": [
+          {
+            "person_id": "a",
+            "seg_id": "s1.01",
+            "quote": "I propose this."
+          }
+        ],
+        "addressed_in": [
+          "s1.05",
+          "s2.05",
+          "s3.05"
+        ]
+      },
+      {
+        "id": "p6",
+        "issue_id": "iss.two",
+        "text_en": "Proposition 6",
+        "text_fr": "Proposition française 6",
+        "rivals": [],
+        "parent": null,
+        "article_ref": null,
+        "first_meeting": 1,
+        "last_meeting": 3,
+        "sources": [
+          {
+            "person_id": "a",
+            "seg_id": "s1.01",
+            "quote": "I propose this."
+          }
+        ],
+        "addressed_in": [
+          "s1.06",
+          "s2.06",
+          "s3.06"
+        ]
+      }
+    ],
+    "concept": [
+      {
+        "id": "c1",
+        "pref_fr": "Élection",
+        "pref_en": "Election"
+      }
+    ],
+    "posting": [
+      {
+        "concept": "c1",
+        "seg_id": "s1.01",
+        "source": "rule",
+        "weight": 1,
+        "evidence": "fixture"
+      }
+    ],
+    "lineage": [
+      {
+        "id": "L1",
+        "label_fr": "Article premier",
+        "label_en": "Article one"
+      }
+    ],
+    "lineage_member": [
+      {
+        "lineage_id": "L1",
+        "version_id": "S3.a1",
+        "stage": "S3"
+      }
+    ],
+    "provision_version": [
+      {
+        "id": "S3.a1",
+        "stage": "S3",
+        "num": "1"
+      },
+      {
+        "id": "S4.a1",
+        "stage": "S4",
+        "num": "1"
+      }
+    ],
+    "lineage_edge": [
+      {
+        "from_ver": "S3.a1",
+        "to_ver": "S4.a1",
+        "relation": "revised",
+        "status": "confirmed"
+      }
+    ],
+    "document": [
+      {
+        "id": "doc1",
+        "title_en": "Draft",
+        "title_fr": "Projet",
+        "seg_id": "s1.01"
+      }
+    ],
+    "document_author": [
+      {
+        "document_id": "doc1",
+        "author_id": "a"
+      }
+    ]
+  },
+  "pass_a": [
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "a",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.01",
+      "quote": "a: oppose p1, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "a: oppose p1, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "b",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.01",
+      "quote": "b: support p1, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p1, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "c",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.01",
+      "quote": "c: oppose p1, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p1, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "d",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.01",
+      "quote": "d: oppose p1, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p1, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "a",
+      "prop_id": "p2",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.02",
+      "quote": "a: support p2, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p2, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "b",
+      "prop_id": "p2",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.02",
+      "quote": "b: support p2, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p2, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "c",
+      "prop_id": "p2",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.02",
+      "quote": "c: oppose p2, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p2, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "d",
+      "prop_id": "p2",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.02",
+      "quote": "d: oppose p2, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p2, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "a",
+      "prop_id": "p3",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.03",
+      "quote": "a: support p3, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p3, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "b",
+      "prop_id": "p3",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.03",
+      "quote": "b: support p3, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p3, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "c",
+      "prop_id": "p3",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.03",
+      "quote": "c: oppose p3, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p3, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "d",
+      "prop_id": "p3",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.03",
+      "quote": "d: oppose p3, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p3, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "a",
+      "prop_id": "p4",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.04",
+      "quote": "a: support p4, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p4, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "b",
+      "prop_id": "p4",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.04",
+      "quote": "b: support p4, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p4, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "c",
+      "prop_id": "p4",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.04",
+      "quote": "c: oppose p4, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p4, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "d",
+      "prop_id": "p4",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.04",
+      "quote": "d: oppose p4, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p4, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "a",
+      "prop_id": "p5",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.05",
+      "quote": "a: support p5, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p5, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "b",
+      "prop_id": "p5",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.05",
+      "quote": "b: support p5, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p5, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "c",
+      "prop_id": "p5",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.05",
+      "quote": "c: oppose p5, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p5, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "d",
+      "prop_id": "p5",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.05",
+      "quote": "d: oppose p5, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p5, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "a",
+      "prop_id": "p6",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.06",
+      "quote": "a: support p6, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p6, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "b",
+      "prop_id": "p6",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.06",
+      "quote": "b: support p6, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p6, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "c",
+      "prop_id": "p6",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.06",
+      "quote": "c: oppose p6, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p6, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "d",
+      "prop_id": "p6",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.06",
+      "quote": "d: oppose p6, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p6, meeting 1"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "a",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.01",
+      "quote": "a: support p1, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p1, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "b",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.01",
+      "quote": "b: support p1, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p1, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "c",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.01",
+      "quote": "c: oppose p1, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p1, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "d",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.01",
+      "quote": "d: oppose p1, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p1, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "a",
+      "prop_id": "p2",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.02",
+      "quote": "a: support p2, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p2, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "b",
+      "prop_id": "p2",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.02",
+      "quote": "b: support p2, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p2, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "c",
+      "prop_id": "p2",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.02",
+      "quote": "c: oppose p2, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p2, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "d",
+      "prop_id": "p2",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.02",
+      "quote": "d: oppose p2, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p2, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "a",
+      "prop_id": "p3",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.03",
+      "quote": "a: support p3, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p3, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "b",
+      "prop_id": "p3",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.03",
+      "quote": "b: support p3, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p3, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "c",
+      "prop_id": "p3",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.03",
+      "quote": "c: oppose p3, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p3, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "d",
+      "prop_id": "p3",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.03",
+      "quote": "d: oppose p3, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p3, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "a",
+      "prop_id": "p4",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.04",
+      "quote": "a: support p4, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p4, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "b",
+      "prop_id": "p4",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.04",
+      "quote": "b: support p4, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p4, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "c",
+      "prop_id": "p4",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.04",
+      "quote": "c: oppose p4, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p4, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "d",
+      "prop_id": "p4",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.04",
+      "quote": "d: oppose p4, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p4, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "a",
+      "prop_id": "p5",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.05",
+      "quote": "a: support p5, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p5, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "b",
+      "prop_id": "p5",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.05",
+      "quote": "b: support p5, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p5, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "c",
+      "prop_id": "p5",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.05",
+      "quote": "c: oppose p5, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p5, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "d",
+      "prop_id": "p5",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.05",
+      "quote": "d: oppose p5, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p5, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "a",
+      "prop_id": "p6",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.06",
+      "quote": "a: support p6, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p6, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "b",
+      "prop_id": "p6",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.06",
+      "quote": "b: support p6, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p6, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "c",
+      "prop_id": "p6",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.06",
+      "quote": "c: oppose p6, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p6, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "d",
+      "prop_id": "p6",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.06",
+      "quote": "d: oppose p6, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p6, meeting 2"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.01",
+      "quote": "a: support p1, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p1, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.01",
+      "quote": "b: support p1, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p1, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "c",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.01",
+      "quote": "c: oppose p1, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p1, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "d",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.01",
+      "quote": "d: oppose p1, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p1, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p2",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.02",
+      "quote": "a: support p2, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p2, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p2",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.02",
+      "quote": "b: support p2, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p2, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "c",
+      "prop_id": "p2",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.02",
+      "quote": "c: oppose p2, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p2, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "d",
+      "prop_id": "p2",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.02",
+      "quote": "d: oppose p2, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p2, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p3",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.03",
+      "quote": "a: support p3, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p3, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p3",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.03",
+      "quote": "b: support p3, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p3, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "c",
+      "prop_id": "p3",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.03",
+      "quote": "c: oppose p3, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p3, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "d",
+      "prop_id": "p3",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.03",
+      "quote": "d: oppose p3, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p3, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p4",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.04",
+      "quote": "a: support p4, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p4, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p4",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.04",
+      "quote": "b: support p4, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p4, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "c",
+      "prop_id": "p4",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.04",
+      "quote": "c: oppose p4, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p4, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "d",
+      "prop_id": "p4",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.04",
+      "quote": "d: oppose p4, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p4, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p5",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.05",
+      "quote": "a: support p5, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p5, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p5",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.05",
+      "quote": "b: support p5, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p5, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "c",
+      "prop_id": "p5",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.05",
+      "quote": "c: oppose p5, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p5, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "d",
+      "prop_id": "p5",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.05",
+      "quote": "d: oppose p5, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p5, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p6",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.06",
+      "quote": "a: support p6, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p6, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p6",
+      "stance": "conditional",
+      "mode": "speech",
+      "seg_id": "s3.06",
+      "quote": "b: conditional p6, meeting 3",
+      "lang": "en",
+      "condition": "If safeguards apply",
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 28,
+        "quote": "b: conditional p6, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "c",
+      "prop_id": "p6",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.06",
+      "quote": "c: oppose p6, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p6, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "d",
+      "prop_id": "p6",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.06",
+      "quote": "d: oppose p6, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p6, meeting 3"
+      },
+      "prov": {
+        "pass": "a",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "vote",
+      "seg_id": "s3.01",
+      "quote": "a voted for.",
+      "lang": "en"
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "vote",
+      "seg_id": "s3.01",
+      "quote": "b voted for.",
+      "lang": "en"
+    },
+    {
+      "kind": "tally",
+      "meeting": 3,
+      "prop_id": "p1",
+      "seg_id": "s3.01",
+      "tally_for": 1,
+      "tally_against": 2,
+      "tally_abstain": 0,
+      "outcome": "adopted",
+      "quote": "One for, two against."
+    }
+  ],
+  "pass_b": [
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "a",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.01",
+      "quote": "a: oppose p1, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "a: oppose p1, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "b",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.01",
+      "quote": "b: support p1, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p1, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "c",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.01",
+      "quote": "c: oppose p1, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p1, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "d",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.01",
+      "quote": "d: oppose p1, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p1, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "a",
+      "prop_id": "p2",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.02",
+      "quote": "a: support p2, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p2, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "b",
+      "prop_id": "p2",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.02",
+      "quote": "b: support p2, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p2, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "c",
+      "prop_id": "p2",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.02",
+      "quote": "c: oppose p2, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p2, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "d",
+      "prop_id": "p2",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.02",
+      "quote": "d: oppose p2, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p2, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "a",
+      "prop_id": "p3",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.03",
+      "quote": "a: support p3, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p3, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "b",
+      "prop_id": "p3",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.03",
+      "quote": "b: support p3, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p3, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "c",
+      "prop_id": "p3",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.03",
+      "quote": "c: oppose p3, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p3, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "d",
+      "prop_id": "p3",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.03",
+      "quote": "d: oppose p3, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p3, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "a",
+      "prop_id": "p4",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.04",
+      "quote": "a: support p4, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p4, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "b",
+      "prop_id": "p4",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.04",
+      "quote": "b: support p4, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p4, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "c",
+      "prop_id": "p4",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.04",
+      "quote": "c: oppose p4, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p4, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "d",
+      "prop_id": "p4",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.04",
+      "quote": "d: oppose p4, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p4, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "a",
+      "prop_id": "p5",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.05",
+      "quote": "a: support p5, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p5, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "b",
+      "prop_id": "p5",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.05",
+      "quote": "b: support p5, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p5, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "c",
+      "prop_id": "p5",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.05",
+      "quote": "c: oppose p5, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p5, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "d",
+      "prop_id": "p5",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.05",
+      "quote": "d: oppose p5, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p5, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "a",
+      "prop_id": "p6",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.06",
+      "quote": "a: support p6, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p6, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "b",
+      "prop_id": "p6",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s1.06",
+      "quote": "b: support p6, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p6, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 1,
+      "person_id": "d",
+      "prop_id": "p6",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s1.06",
+      "quote": "d: oppose p6, meeting 1",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p6, meeting 1"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "a",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.01",
+      "quote": "a: support p1, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p1, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "b",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.01",
+      "quote": "b: support p1, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p1, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "c",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.01",
+      "quote": "c: oppose p1, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p1, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "d",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.01",
+      "quote": "d: oppose p1, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p1, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "a",
+      "prop_id": "p2",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.02",
+      "quote": "a: support p2, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p2, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "b",
+      "prop_id": "p2",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.02",
+      "quote": "b: support p2, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p2, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "c",
+      "prop_id": "p2",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.02",
+      "quote": "c: oppose p2, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p2, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "d",
+      "prop_id": "p2",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.02",
+      "quote": "d: oppose p2, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p2, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "a",
+      "prop_id": "p3",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.03",
+      "quote": "a: support p3, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p3, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "b",
+      "prop_id": "p3",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.03",
+      "quote": "b: support p3, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p3, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "c",
+      "prop_id": "p3",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.03",
+      "quote": "c: oppose p3, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p3, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "d",
+      "prop_id": "p3",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.03",
+      "quote": "d: oppose p3, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p3, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "a",
+      "prop_id": "p4",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.04",
+      "quote": "a: support p4, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p4, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "b",
+      "prop_id": "p4",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.04",
+      "quote": "b: support p4, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p4, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "c",
+      "prop_id": "p4",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.04",
+      "quote": "c: oppose p4, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p4, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "d",
+      "prop_id": "p4",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.04",
+      "quote": "d: oppose p4, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p4, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "a",
+      "prop_id": "p5",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.05",
+      "quote": "a: support p5, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p5, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "b",
+      "prop_id": "p5",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.05",
+      "quote": "b: support p5, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p5, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "c",
+      "prop_id": "p5",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.05",
+      "quote": "c: oppose p5, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p5, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "d",
+      "prop_id": "p5",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.05",
+      "quote": "d: oppose p5, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p5, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "a",
+      "prop_id": "p6",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.06",
+      "quote": "a: support p6, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p6, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "b",
+      "prop_id": "p6",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s2.06",
+      "quote": "b: support p6, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p6, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "c",
+      "prop_id": "p6",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.06",
+      "quote": "c: oppose p6, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p6, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 2,
+      "person_id": "d",
+      "prop_id": "p6",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s2.06",
+      "quote": "d: oppose p6, meeting 2",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p6, meeting 2"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.01",
+      "quote": "a: support p1, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p1, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.01",
+      "quote": "b: support p1, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p1, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "c",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.01",
+      "quote": "c: oppose p1, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p1, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "d",
+      "prop_id": "p1",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.01",
+      "quote": "d: oppose p1, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p1, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p2",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.02",
+      "quote": "a: support p2, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p2, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p2",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.02",
+      "quote": "b: support p2, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p2, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "c",
+      "prop_id": "p2",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.02",
+      "quote": "c: oppose p2, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p2, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "d",
+      "prop_id": "p2",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.02",
+      "quote": "d: oppose p2, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p2, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p3",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.03",
+      "quote": "a: support p3, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p3, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p3",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.03",
+      "quote": "b: support p3, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p3, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "c",
+      "prop_id": "p3",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.03",
+      "quote": "c: oppose p3, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p3, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "d",
+      "prop_id": "p3",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.03",
+      "quote": "d: oppose p3, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p3, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p4",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.04",
+      "quote": "a: support p4, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p4, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p4",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.04",
+      "quote": "b: support p4, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p4, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "c",
+      "prop_id": "p4",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.04",
+      "quote": "c: oppose p4, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p4, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "d",
+      "prop_id": "p4",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.04",
+      "quote": "d: oppose p4, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p4, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p5",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.05",
+      "quote": "a: support p5, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p5, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p5",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.05",
+      "quote": "b: support p5, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "b: support p5, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "c",
+      "prop_id": "p5",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.05",
+      "quote": "c: oppose p5, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p5, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "d",
+      "prop_id": "p5",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.05",
+      "quote": "d: oppose p5, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p5, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p6",
+      "stance": "support",
+      "mode": "speech",
+      "seg_id": "s3.06",
+      "quote": "a: support p6, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 24,
+        "quote": "a: support p6, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p6",
+      "stance": "conditional",
+      "mode": "speech",
+      "seg_id": "s3.06",
+      "quote": "b: conditional p6, meeting 3",
+      "lang": "en",
+      "condition": "If safeguards apply",
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 28,
+        "quote": "b: conditional p6, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "c",
+      "prop_id": "p6",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.06",
+      "quote": "c: oppose p6, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "c: oppose p6, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "d",
+      "prop_id": "p6",
+      "stance": "oppose",
+      "mode": "speech",
+      "seg_id": "s3.06",
+      "quote": "d: oppose p6, meeting 3",
+      "lang": "en",
+      "condition": null,
+      "context_seg_id": null,
+      "evidence": {
+        "start": 0,
+        "end": 23,
+        "quote": "d: oppose p6, meeting 3"
+      },
+      "prov": {
+        "pass": "b",
+        "model": "fixture"
+      }
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "a",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "vote",
+      "seg_id": "s3.01",
+      "quote": "a voted for.",
+      "lang": "en"
+    },
+    {
+      "kind": "event",
+      "meeting": 3,
+      "person_id": "b",
+      "prop_id": "p1",
+      "stance": "support",
+      "mode": "vote",
+      "seg_id": "s3.01",
+      "quote": "b voted for.",
+      "lang": "en"
+    },
+    {
+      "kind": "tally",
+      "meeting": 3,
+      "prop_id": "p1",
+      "seg_id": "s3.01",
+      "tally_for": 1,
+      "tally_against": 2,
+      "tally_abstain": 0,
+      "outcome": "adopted",
+      "quote": "One for, two against."
+    }
+  ],
+  "issues": [
+    {
+      "id": "iss.one",
+      "label_en": "First issue",
+      "label_fr": "Première question"
+    },
+    {
+      "id": "iss.two",
+      "label_en": "Second issue",
+      "label_fr": "Deuxième question"
+    }
+  ],
+  "phases": [
+    {
+      "id": "ph1",
+      "label_en": "First phase",
+      "label_fr": "Première phase",
+      "meetings": [
+        1,
+        2
+      ]
+    }
+  ]
+}

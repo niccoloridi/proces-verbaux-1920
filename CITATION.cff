@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Procès-verbaux 1920 – edition pipeline"
+version: "0.9.0"
+date-released: "2026-12-20"
+license: MIT
+doi: 10.5281/zenodo.25459280
+repository-code: "https://github.com/niccoloridi/proces-verbaux-1920"
+url: "https://niccoloridi.com/proces-verbaux/"
+authors:
+  - family-names: Ridi
+    given-names: Niccolò
+    affiliation: "King's College London"
+    orcid: "https://orcid.org/0000-0002-7118-9555"
+references:
+  - type: dataset
+    title: "Procès-verbaux du Comité consultatif de juristes, 1920 – digital edition"
+    version: "0.9.0"
+    doi: 10.5281/zenodo.24514021
+    authors:
+      - family-names: Ridi
+        given-names: Niccolò

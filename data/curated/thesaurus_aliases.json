@@ -1,0 +1,12 @@
+{
+ "t.etats-unis": "state.united-states",
+ "t.suede": "c.swedish-scheme",
+ "c.arbitration-treaties-2": "c.arbitration-treaties",
+ "c.questionnaire-on-the-organisation-of-the-court-2": "c.questionnaire-on-the-organisation-of-the-court",
+ "c.committee-agenda-2": "c.committee-agenda",
+ "c.covenant-of-the-league-of-nations-2": "c.covenant-of-the-league-of-nations",
+ "c.root-phillimore-plan-2": "c.root-phillimore-plan",
+ "c.procedure-of-the-court-2": "c.procedure-of-the-court",
+ "c.unilateral-arraignment": "c.unilateral-summons",
+ "c.draft-scheme-of-the-drafting-committee": "c.drafting-committee-draft-scheme"
+}

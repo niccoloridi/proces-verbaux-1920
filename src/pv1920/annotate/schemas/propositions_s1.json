@@ -1,0 +1,121 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "properties": {
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "prop_id": {
+      "type": "string"
+     },
+     "issue_id": {
+      "type": "string"
+     },
+     "text_en": {
+      "type": "string"
+     },
+     "text_fr": {
+      "type": "string"
+     },
+     "kind": {
+      "type": "string",
+      "enum": [
+       "broad",
+       "child"
+      ]
+     },
+     "parent_id": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "lane": {
+      "type": "string",
+      "enum": [
+       "substantive",
+       "committee_process"
+      ]
+     },
+     "article_ref": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "origin": {
+      "type": "string"
+     },
+     "seg_id": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     },
+     "lang": {
+      "type": "string",
+      "enum": [
+       "fr",
+       "en"
+      ]
+     },
+     "more_sources": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "properties": {
+        "seg_id": {
+         "type": "string"
+        },
+        "quote": {
+         "type": "string"
+        },
+        "lang": {
+         "type": "string",
+         "enum": [
+          "fr",
+          "en"
+         ]
+        }
+       },
+       "required": [
+        "seg_id",
+        "quote",
+        "lang"
+       ]
+      }
+     },
+     "addressed_in": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "prop_id",
+     "issue_id",
+     "text_en",
+     "text_fr",
+     "kind",
+     "parent_id",
+     "lane",
+     "article_ref",
+     "origin",
+     "seg_id",
+     "quote",
+     "lang",
+     "more_sources",
+     "addressed_in"
+    ]
+   }
+  }
+ },
+ "required": [
+  "items"
+ ]
+}

@@ -1,0 +1,44 @@
+_doc: >
+  Phases of the Committee's work (2026-11-11). PROVISIONAL: boundaries set from per-meeting counts of
+  subject terms (organisation, election, compétence, sources, procédure, vœux, rédaction) over the FR text; to be
+  checked against each meeting's agenda once turns exist. Used for time-sliced analyses of positions.
+phases:
+  - id: ph1
+    label_fr: Ouverture et méthode
+    label_en: Opening and method
+    meetings: [1, 3]
+    dates: [1920-06-16, 1920-06-18]
+    note: Public opening; rules of procedure; general agenda; Descamps's exposé and the synopsis of earlier plans (m2).
+  - id: ph2
+    label_fr: Composition de la Cour et élection des juges
+    label_en: Composition of the Court and election of judges
+    meetings: [4, 8]
+    dates: [1920-06-19, 1920-06-24]
+  - id: ph3
+    label_fr: Compétence – juridiction obligatoire et citation unilatérale
+    label_en: Jurisdiction – compulsory jurisdiction and unilateral summons
+    meetings: [9, 14]
+    dates: [1920-06-25, 1920-07-02]
+    note: Fernandes joins (m9); de Lapradelle absent m11–12; Root–Phillimore plan tabled m13; Descamps's draft on rules to apply m13.
+  - id: ph4
+    label_fr: Droit applicable, puis le projet Root–Phillimore article par article
+    label_en: Applicable law, then the Root–Phillimore plan article by article
+    meetings: [15, 22]
+    dates: [1920-07-03, 1920-07-12]
+    note: m15 sources of law (Art. 38 lineage); m16–m21 dominated by the electoral system.
+  - id: ph5
+    label_fr: Vœux, procédure et questions réservées
+    label_en: Recommendations (vœux), procedure and reserved questions
+    meetings: [23, 24]
+    dates: [1920-07-13, 1920-07-14]
+  - id: gap
+    label_fr: Comité de rédaction (pas de procès-verbaux)
+    label_en: Drafting committee (no minutes)
+    meetings: []
+    dates: [1920-07-15, 1920-07-18]
+  - id: ph6
+    label_fr: Avant-projet, lectures et adoption
+    label_en: Draft-scheme, readings and adoption
+    meetings: [25, 35]
+    dates: [1920-07-19, 1920-07-24]
+    note: S1 tabled m25; S2 batches m28–m31; first reading adopted m31 (per-article ledger, named votes); final text m32; Report m34; closing m35.

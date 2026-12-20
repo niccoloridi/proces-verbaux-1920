@@ -1,0 +1,187 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "properties": {
+  "segment_ledger": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "seg_id": {
+      "type": "string"
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "addressed",
+       "procedural",
+       "none"
+      ]
+     }
+    },
+    "required": [
+     "seg_id",
+     "status"
+    ]
+   }
+  },
+  "events": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "seg_id": {
+      "type": "string"
+     },
+     "person_id": {
+      "type": "string"
+     },
+     "prop_id": {
+      "type": "string"
+     },
+     "stance": {
+      "type": "string",
+      "enum": [
+       "support",
+       "oppose",
+       "conditional",
+       "unclear",
+       "abstain"
+      ]
+     },
+     "mode": {
+      "type": "string",
+      "enum": [
+       "speech",
+       "vote",
+       "tabled_text"
+      ]
+     },
+     "quote": {
+      "type": "string"
+     },
+     "quote_lang": {
+      "type": "string",
+      "enum": [
+       "fr",
+       "en"
+      ]
+     },
+     "condition": {
+      "type": [
+       "string",
+       "null"
+      ]
+     },
+     "context_seg_id": {
+      "type": [
+       "string",
+       "null"
+      ]
+     }
+    },
+    "required": [
+     "seg_id",
+     "person_id",
+     "prop_id",
+     "stance",
+     "mode",
+     "quote",
+     "quote_lang",
+     "condition",
+     "context_seg_id"
+    ]
+   }
+  },
+  "tallies": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "prop_id": {
+      "type": "string"
+     },
+     "for": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "against": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "abstain": {
+      "type": [
+       "integer",
+       "null"
+      ]
+     },
+     "outcome": {
+      "type": "string",
+      "enum": [
+       "adopted",
+       "rejected",
+       "withdrawn",
+       "referred",
+       "unknown"
+      ]
+     },
+     "seg_id": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "prop_id",
+     "for",
+     "against",
+     "abstain",
+     "outcome",
+     "seg_id",
+     "quote"
+    ]
+   }
+  },
+  "proposed_new": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+     "issue_id": {
+      "type": "string"
+     },
+     "text_en": {
+      "type": "string"
+     },
+     "seg_id": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "issue_id",
+     "text_en",
+     "seg_id",
+     "quote"
+    ]
+   }
+  }
+ },
+ "required": [
+  "segment_ledger",
+  "events",
+  "tallies",
+  "proposed_new"
+ ]
+}

@@ -1,0 +1,26 @@
+_doc: >
+  Issue list for propositions, positions and coalitions DRAFT, 2026-11-11, for editorial
+  sign-off. Each issue groups propositions; lineages (provisions) and index terms attach later (lineages; thesaurus postings). Printed-index
+  headings in index_hint are where to look; phases are where the debate concentrates (phases.yaml).
+issues:
+  - {id: iss.nature, label_en: "Nature of the Court; relation to the Permanent Court of Arbitration", label_fr: "Caractère de la Cour; rapport avec la Cour d'arbitrage", index_hint: ["Caractère de la Cour", "Cour d'arbitrage"], phases: [ph1, ph2]}
+  - {id: iss.composition, label_en: "Number of judges and deputy-judges", label_fr: "Nombre des juges et des juges suppléants", index_hint: ["Juges", "Juges suppléants"], phases: [ph2, ph6]}
+  - {id: iss.qualifications, label_en: "Qualifications of judges", label_fr: "Qualités requises des juges", index_hint: ["Juges", "Jurisconsultes"], phases: [ph2, ph4]}
+  - {id: iss.election, label_en: "Mode of election (Council and Assembly; nomination by national groups)", label_fr: "Mode d'élection (Conseil et Assemblée; présentation par les groupes nationaux)", index_hint: ["Election", "Nomination", "Corps électoral"], phases: [ph2, ph4, ph6]}
+  - {id: iss.representation, label_en: "Representation of great powers, legal systems and civilisations", label_fr: "Représentation des grandes Puissances, des systèmes juridiques et des civilisations", index_hint: ["Civilisations", "Grandes Puissances"], phases: [ph2, ph4]}
+  - {id: iss.nationality, label_en: "Nationality of judges; national judges in a case", label_fr: "Nationalité des juges; juges nationaux", index_hint: ["Juges nationaux", "Nationalité"], phases: [ph4, ph6]}
+  - {id: iss.independence, label_en: "Independence: incompatibilities, privileges, salaries", label_fr: "Indépendance: incompatibilités, privilèges, traitements", index_hint: ["Incompatibilités", "Traitements", "Immunités"], phases: [ph4, ph6]}
+  - {id: iss.organisation, label_en: "Term, sessions, permanence, presidency, registry, seat", label_fr: "Durée du mandat, sessions, permanence, présidence, greffe, siège", index_hint: ["Périodicité", "Siège", "Greffe", "Président"], phases: [ph4, ph6]}
+  - {id: iss.chambers, label_en: "Chambers (labour, transit, summary procedure)", label_fr: "Chambres (travail, transit, procédure sommaire)", index_hint: ["Chambres", "Division", "Procédure sommaire"], phases: [ph4, ph6]}
+  - {id: iss.access, label_en: "Access to the Court (members, non-members, private persons)", label_fr: "Accès à la Cour (membres, non-membres, particuliers)", index_hint: ["Admission à la Cour", "Particuliers"], phases: [ph3, ph6]}
+  - {id: iss.compulsory, label_en: "Compulsory jurisdiction and unilateral summons", label_fr: "Juridiction obligatoire et citation unilatérale", index_hint: ["Compétence de la Cour: obligatoire", "Citation unilatérale"], phases: [ph3, ph6]}
+  - {id: iss.disputes, label_en: "Categories of disputes (legal vs political; Covenant Arts. 13–14)", label_fr: "Catégories de différends (juridiques et politiques; art. 13–14 du Pacte)", index_hint: ["Caractère des conflits", "Article 13 du Pacte"], phases: [ph3]}
+  - {id: iss.sources, label_en: "Applicable law (draft Art. 31/35 → Statute Art. 38)", label_fr: "Droit applicable (art. 31/35 du projet → art. 38 du Statut)", index_hint: ["Règles à appliquer", "Droit"], phases: [ph4, ph6]}
+  - {id: iss.nonliquet, label_en: "Non liquet, equity and decision ex aequo et bono", label_fr: "Non liquet, équité et décision ex aequo et bono", index_hint: ["Equité", "Non liquet"], phases: [ph4]}
+  - {id: iss.advisory, label_en: "Advisory opinions", label_fr: "Avis consultatifs", index_hint: ["Avis consultatifs"], phases: [ph3, ph6]}
+  - {id: iss.procedure, label_en: "Procedure (written/oral, languages, default, interim measures)", label_fr: "Procédure (écrite/orale, langues, défaut, mesures conservatoires)", index_hint: ["Procédure", "Langue"], phases: [ph5, ph6]}
+  - {id: iss.judgment, label_en: "Judgments: reasons, dissents, binding force, revision, interpretation, intervention", label_fr: "Arrêts: motifs, opinions dissidentes, force obligatoire, révision, interprétation, intervention", index_hint: ["Arrêt", "Opinions dissidentes", "Révision", "Intervention"], phases: [ph5, ph6]}
+  - {id: iss.execution, label_en: "Execution of judgments", label_fr: "Exécution des arrêts", index_hint: ["Exécution"], phases: [ph5]}
+  - {id: iss.criminal, label_en: "High Court of International Justice (crimes against international order)", label_fr: "Haute Cour de Justice Internationale", index_hint: ["Haute Cour", "Crimes"], phases: [ph5, ph6]}
+  - {id: iss.voeux, label_en: "Recommendations: codification conferences, Academy of International Law", label_fr: "Vœux: conférences de codification, Académie de droit international", index_hint: ["Académie de droit international", "Conférences"], phases: [ph5, ph6]}
+  - {id: iss.procedural, label_en: "Committee's own procedure (not a substantive issue; excluded from coalitions)", label_fr: "Procédure du Comité", index_hint: ["Règles de procédure", "Agenda du Comité"], phases: [ph1], exclude_from_coalitions: true}

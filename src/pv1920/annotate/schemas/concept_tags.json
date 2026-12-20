@@ -1,0 +1,62 @@
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "items"
+ ],
+ "properties": {
+  "items": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+     "seg_id",
+     "concepts"
+    ],
+    "properties": {
+     "seg_id": {
+      "type": "string"
+     },
+     "concepts": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+       "type": "object",
+       "additionalProperties": false,
+       "required": [
+        "concept",
+        "salience",
+        "quote",
+        "lang"
+       ],
+       "properties": {
+        "concept": {
+         "type": "string"
+        },
+        "salience": {
+         "type": "string",
+         "enum": [
+          "main",
+          "mention"
+         ]
+        },
+        "quote": {
+         "type": "string",
+         "minLength": 1
+        },
+        "lang": {
+         "type": "string",
+         "enum": [
+          "fr",
+          "en"
+         ]
+        }
+       }
+      }
+     }
+    }
+   }
+  }
+ }
+}

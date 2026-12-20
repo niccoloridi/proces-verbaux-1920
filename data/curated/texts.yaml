@@ -1,0 +1,582 @@
+_doc: Registry of provision texts by stage (2026-11-11). S0 = member proposals/drafts/amendments tabled as annexes;
+  author 'to confirm'/'identify' items need reading. PDF ranges from annex detection in pv_interim; printed = PDF - 10.
+stages:
+  S0: Member proposals and annex texts
+  S1: Drafting committee avant-projet (tabled 19 July)
+  S2: Modified texts (three batches)
+  S3: Adopted on first reading
+  S4: Committee's final draft-scheme
+  R: Report to the Council
+  S5: Statute adopted by the Assembly, 13 Dec 1920
+texts:
+- id: S0.m05.a1
+  stage: S0
+  src: pv
+  meeting: 5
+  annex: 1
+  pdf:
+  - 152
+  - 153
+  authors:
+  - descamps
+  kind: draft
+  title: Projet du Baron Descamps (organisation)
+- id: S0.m05.a2
+  stage: S0
+  src: pv
+  meeting: 5
+  annex: 2
+  pdf:
+  - 154
+  - 154
+  authors:
+  - phillimore
+  kind: proposal
+  title: Proposition de Lord Phillimore
+- id: S0.m06.a1
+  stage: S0
+  src: pv
+  meeting: 6
+  annex: 1
+  pdf:
+  - 168
+  - 169
+  authors:
+  - altamira
+  kind: proposal
+  title: Proposition de M. Altamira
+- id: S0.m06.a3
+  stage: S0
+  src: pv
+  meeting: 6
+  annex: 3
+  pdf:
+  - 175
+  - 175
+  authors:
+  - adatci
+  kind: draft
+  title: Projet présenté par M. Adatci
+- id: S0.m06.a4
+  stage: S0
+  src: pv
+  meeting: 6
+  annex: 4
+  pdf:
+  - 176
+  - 176
+  authors:
+  - root
+  kind: proposal
+  title: Proposition de Mr. Root
+- id: S0.m07.a1
+  stage: S0
+  src: pv
+  meeting: 7
+  annex: 1
+  pdf:
+  - 193
+  - 194
+  authors:
+  - ricci-busatti
+  kind: draft
+  title: Proposition de M. Ricci Busatti
+- id: S0.m11.a2
+  stage: S0
+  src: pv
+  meeting: 11
+  annex: 2
+  pdf:
+  - 262
+  - 262
+  authors:
+  - phillimore
+  kind: draft
+  title: Article sur la question de compétence proposé par Lord Phillimore
+- id: S0.m11.a3
+  stage: S0
+  src: pv
+  meeting: 11
+  annex: 3
+  pdf:
+  - 263
+  - 263
+  authors:
+  - phillimore
+  - hagerup
+  kind: draft
+  title: Proposition de Lord Phillimore avec amendement de M. Hagerup
+- id: S0.m11.a4
+  stage: S0
+  src: pv
+  meeting: 11
+  annex: 4
+  pdf:
+  - 264
+  - 266
+  authors:
+  - descamps
+  kind: memo
+  title: Note du Baron Descamps sur la judicature obligatoire
+- id: S0.m12.a1
+  stage: S0
+  src: pv
+  meeting: 12
+  annex: 1
+  pdf:
+  - 282
+  - 282
+  authors:
+  - descamps
+  kind: draft
+  title: Proposition transactionnelle communiquée par le Baron Descamps
+- id: S0.m12.a2
+  stage: S0
+  src: pv
+  meeting: 12
+  annex: 2
+  pdf:
+  - 283
+  - 283
+  authors:
+  - altamira
+  kind: draft
+  title: Projet de M. Altamira
+- id: S0.m12.a3
+  stage: S0
+  src: pv
+  meeting: 12
+  annex: 3
+  pdf:
+  - 284
+  - 284
+  authors:
+  - ricci-busatti
+  kind: amendment
+  title: Amendements de M. Ricci-Busatti au texte communiqué par le Baron Descamps (30 juin)
+- id: S0.m12.a3bis
+  stage: S0
+  src: pv
+  meeting: 12
+  annex: 3bis
+  pdf:
+  - 285
+  - 285
+  authors:
+  - descamps
+  - ricci-busatti
+  kind: draft
+  title: Le texte du Baron Descamps amendé par M. Ricci-Busatti
+- id: S0.m12.a4
+  stage: S0
+  src: pv
+  meeting: 12
+  annex: 4
+  pdf:
+  - 286
+  - 286
+  authors:
+  - phillimore
+  kind: amendment
+  title: Amendement de Lord Phillimore au dernier alinéa du texte du Baron Descamps
+- id: S0.m12.a5
+  stage: S0
+  src: pv
+  meeting: 12
+  annex: 5
+  pdf:
+  - 287
+  - 288
+  authors:
+  - phillimore
+  kind: draft
+  title: Texte (Descamps, compétence) amendé par Lord Phillimore
+- id: S0.m13.a1
+  stage: S0
+  src: pv
+  meeting: 13
+  annex: 1
+  pdf:
+  - 308
+  - 311
+  authors:
+  - root
+  - phillimore
+  kind: draft
+  title: Projet Root–Phillimore, première partie (organisation)
+- id: S0.m13.a2
+  stage: S0
+  src: pv
+  meeting: 13
+  annex: 2
+  pdf:
+  - 312
+  - 315
+  authors:
+  - ricci-busatti
+  kind: draft
+  title: Projet de M. Ricci-Busatti remplaçant et complétant le projet d'organisation (30 juin)
+- id: S0.m13.a3
+  stage: S0
+  src: pv
+  meeting: 13
+  annex: 3
+  pdf:
+  - 316
+  - 316
+  authors:
+  - descamps
+  kind: draft
+  title: Proposition du Baron Descamps (règles à appliquer)
+- id: S0.m14.a2
+  stage: S0
+  src: pv
+  meeting: 14
+  annex: 2
+  pdf:
+  - 336
+  - 338
+  authors:
+  - root
+  - phillimore
+  kind: draft
+  title: Deuxième partie du Projet Root–Phillimore (art. 18 ff.)
+- id: S0.m14.a3
+  stage: S0
+  src: pv
+  meeting: 14
+  annex: 3
+  pdf:
+  - 339
+  - 340
+  authors: []
+  kind: amendment
+  title: 'Remarques et amendements au projet Root–Phillimore (organisation) – author: check end of annex'
+- id: S0.m15.a1
+  stage: S0
+  src: pv
+  meeting: 15
+  annex: 1
+  pdf:
+  - 354
+  - 354
+  authors:
+  - root
+  kind: draft
+  title: Texte amendé présenté par Mr. Root (règles à appliquer)
+- id: S0.m15.a3
+  stage: S0
+  src: pv
+  meeting: 15
+  annex: 3
+  pdf:
+  - 357
+  - 360
+  authors:
+  - five_neutral_powers
+  kind: reference
+  title: Projet des Cinq Puissances neutres, avec annotations (prior plan, not a member proposal)
+- id: S0.m15.a4
+  stage: S0
+  src: pv
+  meeting: 15
+  annex: 4
+  pdf:
+  - 361
+  - 362
+  authors:
+  - descamps
+  - phillimore
+  kind: draft
+  title: Propositions présentées par le Président et Lord Phillimore, avec amendements
+- id: S0.m16.a1
+  stage: S0
+  src: pv
+  meeting: 16
+  annex: 1
+  pdf:
+  - 383
+  - 387
+  authors:
+  - descamps
+  kind: draft
+  title: Avant-projet concernant la Cour Permanente de Justice Internationale, présenté par le Baron Descamps
+- id: S0.m16.a2
+  stage: S0
+  src: pv
+  meeting: 16
+  annex: 2
+  pdf:
+  - 388
+  - 388
+  authors:
+  - root
+  kind: proposal
+  title: Proposition de Mr. Root
+- id: S0.m16.a3
+  stage: S0
+  src: pv
+  meeting: 16
+  annex: 3
+  pdf:
+  - 389
+  - 392
+  authors:
+  - loder
+  kind: amendment
+  title: Amendements proposés par M. Loder au projet Root–Phillimore
+- id: S0.m17.a1
+  stage: S0
+  src: pv
+  meeting: 17
+  annex: 1
+  pdf:
+  - 412
+  - 412
+  authors:
+  - ricci-busatti
+  kind: draft
+  title: Contre-projet de M. Ricci-Busatti
+- id: S0.m17.a3
+  stage: S0
+  src: pv
+  meeting: 17
+  annex: 3
+  pdf:
+  - 414
+  - 414
+  authors:
+  - adatci
+  kind: proposal
+  title: Proposition de M. Adatci
+- id: S0.m19.a1
+  stage: S0
+  src: pv
+  meeting: 19
+  annex: 1
+  pdf:
+  - 453
+  - 453
+  authors:
+  - ricci-busatti
+  kind: amendment
+  title: Amendement à l'article 6 du projet Root–Phillimore
+- id: S0.m19.a2
+  stage: S0
+  src: pv
+  meeting: 19
+  annex: 2
+  pdf:
+  - 454
+  - 454
+  authors:
+  - phillimore
+  kind: draft
+  title: Texte présenté par Lord Phillimore
+- id: S0.m23.a2
+  stage: S0
+  src: pv
+  meeting: 23
+  annex: 2
+  pdf:
+  - 531
+  - 531
+  authors:
+  - descamps
+  kind: draft
+  title: Proposition du Baron Descamps
+- id: S0.m23.a3
+  stage: S0
+  src: pv
+  meeting: 23
+  annex: 3
+  pdf:
+  - 532
+  - 533
+  authors:
+  - root
+  - phillimore
+  kind: draft
+  title: Tirage à part des articles 25 et suivants du projet Root–Phillimore
+- id: S0.m23.a4
+  stage: S0
+  src: pv
+  meeting: 23
+  annex: 4
+  pdf:
+  - 534
+  - 534
+  authors:
+  - ricci-busatti
+  kind: amendment
+  title: Amendements de M. Ricci-Busatti aux articles 25–28 du projet Root–Phillimore
+- id: S0.m24.a1
+  stage: S0
+  src: pv
+  meeting: 24
+  annex: 1
+  pdf:
+  - 555
+  - 555
+  authors:
+  - phillimore
+  kind: amendment
+  title: Amendements de Lord Phillimore en vue d'un accord avec le Président
+- id: S0.m24.a2
+  stage: S0
+  src: pv
+  meeting: 24
+  annex: 2
+  pdf:
+  - 556
+  - 556
+  authors:
+  - descamps
+  kind: proposal
+  title: Proposition du Baron Descamps
+- id: S0.m24.a3
+  stage: S0
+  src: pv
+  meeting: 24
+  annex: 3
+  pdf:
+  - 557
+  - 558
+  authors:
+  - root
+  - phillimore
+  kind: draft
+  title: Articles 29–32 du projet Root–Phillimore
+- id: S0.m24.a5
+  stage: S0
+  src: pv
+  meeting: 24
+  annex: 5
+  pdf:
+  - 559
+  - 560
+  authors:
+  - ricci-busatti
+  kind: amendment
+  title: Amendements aux articles 29–31 du projet Root–Phillimore par M. Ricci-Busatti
+- id: S1
+  stage: S1
+  src: pv
+  meeting: 25
+  annex: 2
+  pdf:
+  - 571
+  - 582
+  authors:
+  - drafting_committee
+  kind: draft
+  title: Avant-projet du Comité de rédaction
+  printed:
+  - 561
+  - 571
+  note: 'Article numbering restarts by chapter (CHAPITRE 3 procédure: Article 1…).'
+- id: S2a
+  stage: S2
+  src: pv
+  meeting: 28
+  annex: 1
+  pdf:
+  - 605
+  - 616
+  authors:
+  - drafting_committee
+  kind: draft
+  title: Texte révisé du Comité de rédaction (organisation)
+  printed:
+  - 595
+  - 605
+  note: Distributed only in French (note *, PDF 605).
+- id: S2b
+  stage: S2
+  src: pv
+  meeting: 30
+  annex: 1-3
+  pdf:
+  - 633
+  - 654
+  authors:
+  - drafting_committee
+  kind: draft
+  title: Texte révisé des articles réservés le 19 juillet; compétence; procédure
+  printed:
+  - 623
+  - 644
+- id: S2c
+  stage: S2
+  src: pv
+  meeting: 31
+  annex: 1
+  pdf:
+  - 663
+  - 668
+  authors:
+  - drafting_committee
+  kind: draft
+  title: Articles 28bis ff., texte modifié
+  printed:
+  - 653
+  - 657
+- id: S3
+  stage: S3
+  src: pv
+  meeting: 31
+  annex: 2
+  pdf:
+  - 669
+  - 680
+  authors:
+  - committee
+  kind: draft
+  title: Texte adopté en première lecture
+  printed:
+  - 659
+  - 670
+- id: S4
+  stage: S4
+  src: pv
+  meeting: 32
+  annex: 1
+  pdf:
+  - 683
+  - 696
+  authors:
+  - committee
+  kind: draft
+  title: Avant-projet (texte définitif du Comité)
+  printed:
+  - 673
+  - 685
+- id: R
+  stage: R
+  src: pv
+  meeting: 34
+  annex: 1
+  pdf:
+  - 703
+  - 759
+  authors:
+  - committee
+  kind: report
+  title: Rapport au Conseil (commentary; does not amend)
+  printed:
+  - 693
+  - 749
+- id: S5
+  stage: S5
+  src: d01
+  meeting: null
+  annex: null
+  pdf:
+  - 12
+  - 53
+  authors:
+  - assembly
+  kind: statute
+  title: Statut de la Cour (Assemblée, 13 décembre 1920)
+  note: Series D No. 1 (1926 ed.); FR on even PDF pages, EN on odd; printed page numbers shared by facing pages. Spot-collate
+    Arts. 36–38 with the 1920 text.

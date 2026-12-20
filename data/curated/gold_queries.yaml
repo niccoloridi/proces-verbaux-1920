@@ -1,0 +1,45 @@
+_doc: >
+  Gold queries for the embedding bake-off (2026-11-11). Relevance = the printed Index analytique pages of the
+  node (data/build/index/tree.json), mapped to segments on those PDF pages. Metrics: hit@10 (any top-10 result on a
+  relevant page) and page-recall@10. Mix of French, English, cross-lingual and modern paraphrase queries.
+queries:
+  - {q: "juridiction obligatoire de la Cour", lang: fr, node: t.competence-de-la-cour.obligatoire}
+  - {q: "compulsory jurisdiction", lang: en, node: t.competence-de-la-cour.obligatoire}
+  - {q: "optional clause accepting the Court's jurisdiction in advance", lang: en, kind: paraphrase, node: t.competence-de-la-cour.obligatoire}
+  - {q: "un État peut-il assigner un autre État devant la Cour sans son accord", lang: fr, kind: paraphrase, node: t.citation-unilaterale}
+  - {q: "unilateral summons of a State before the Court", lang: en, node: t.citation-unilaterale}
+  - {q: "règles de droit que la Cour doit appliquer", lang: fr, node: t.droit-materiel}
+  - {q: "sources of international law the judges must apply", lang: en, kind: paraphrase, node: t.droit-materiel}
+  - {q: "le juge ne peut refuser de statuer faute de règle", lang: fr, kind: paraphrase, node: t.non-liquet}
+  - {q: "non liquet", lang: en, node: t.non-liquet}
+  - {q: "élection des juges par le Conseil et l'Assemblée", lang: fr, node: t.election-des-juges}
+  - {q: "how should the judges be elected", lang: en, kind: paraphrase, node: t.election-des-juges}
+  - {q: "présentation des candidats par les groupes nationaux de la Cour d'arbitrage", lang: fr, node: t.presentation-des-candidats}
+  - {q: "nomination of candidates by national groups", lang: en, node: t.nomination-des-juges}
+  - {q: "nombre des juges titulaires", lang: fr, node: t.nombre-des-juges}
+  - {q: "how many judges should sit on the Court", lang: en, kind: paraphrase, node: t.nombre-des-juges}
+  - {q: "juges suppléants", lang: fr, node: t.suppleants}
+  - {q: "deputy judges", lang: en, node: t.suppleants}
+  - {q: "juges nationaux dans une affaire", lang: fr, node: t.juges-nationaux}
+  - {q: "judge of the nationality of a party", lang: en, kind: paraphrase, node: t.juges-nationaux}
+  - {q: "incompatibilité avec des fonctions politiques", lang: fr, node: t.incompatibilite}
+  - {q: "judges may not hold political office", lang: en, kind: paraphrase, node: t.incompatibilite}
+  - {q: "égalité des États dans la composition de la Cour", lang: fr, node: t.egalite-des-etats}
+  - {q: "equality of States versus great powers", lang: en, kind: paraphrase, node: t.egalite-des-etats}
+  - {q: "représentation des principaux systèmes juridiques du monde", lang: fr, node: t.representation}
+  - {q: "representation of civilisations and legal systems", lang: en, node: t.representation}
+  - {q: "division de la Cour en chambres", lang: fr, node: t.division-en-chambres}
+  - {q: "special chambers for labour and transit", lang: en, kind: paraphrase, node: t.division-into-chambers}
+  - {q: "Haute Cour de justice compétente en matière pénale", lang: fr, node: t.haute-cour-de-justice-avec-competence-penale}
+  - {q: "international criminal court for crimes against the international order", lang: en, kind: paraphrase, node: t.haute-cour-de-justice-avec-competence-penale}
+  - {q: "Cour permanente d'arbitrage de 1899", lang: fr, node: t.cour-d-arbitrage}
+  - {q: "relationship with the Permanent Court of Arbitration", lang: en, kind: paraphrase, node: t.cour-d-arbitrage}
+  - {q: "projet de Cour de justice arbitrale de 1907", lang: fr, node: t.projet-de-1907-cour-de-justice-arbitrale}
+  - {q: "Court of Arbitral Justice draft convention 1907", lang: en, node: t.projet-de-1907-cour-de-justice-arbitrale}
+  - {q: "Cour des prises", lang: fr, node: t.prises-cour-des}
+  - {q: "International Prize Court", lang: en, node: t.prises-cour-des}
+  - {q: "États non membres de la Société des Nations", lang: fr, node: t.non-membres-de-la-societe-des-nations}
+  - {q: "access to the Court for States outside the League", lang: en, kind: paraphrase, node: t.states-not-members-of-the-league}
+  - {q: "article 14 du Pacte", lang: fr, node: t.article-14-du-pacte}
+  - {q: "Article 13 of the Covenant arbitration of legal disputes", lang: en, node: t.article-13-du-pacte}
+  - {q: "plan scandinave", lang: fr, node: t.scandinave-projet}

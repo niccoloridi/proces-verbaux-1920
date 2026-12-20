@@ -1,0 +1,814 @@
+_doc: 'Roster and presence per meeting. Source: the ''Présidence de…'' and ''Sont présents…'' line at the head of each meeting
+  (verified 2026-11-11). Members are coalition nodes; adviser/secretariat/guest/collective never are.'
+persons:
+- id: adatci
+  name: Mineichirō Adatci
+  forms_fr:
+  - M. ADATCI
+  forms_en:
+  - M. ADATCI
+  state: Japan
+  role: member
+  seat: japan
+  orig_lang: fr
+  cue_keys:
+  - ADATCI
+- id: altamira
+  name: Rafael Altamira
+  forms_fr:
+  - M. ALTAMIRA
+  forms_en:
+  - M. ALTAMIRA
+  state: Spain
+  role: member
+  seat: spain
+  orig_lang: fr
+  cue_keys:
+  - ALTAMIRA
+- id: bevilaqua
+  name: Clóvis Beviláqua
+  forms_fr:
+  - M. BEVILAQUA
+  forms_en:
+  - M. BEVILAQUA
+  state: Brazil
+  role: member
+  seat: brazil
+  orig_lang: fr
+  cue_keys:
+  - BEVILAQUA
+  note: Appointed but never attended; seat taken by Fernandes (Preface, PDF 9–10).
+- id: descamps
+  name: Baron Édouard Descamps
+  forms_fr:
+  - Le PRÉSIDENT
+  - M. le BARON DESCAMPS
+  forms_en:
+  - The PRESIDENT
+  - BARON DESCAMPS
+  state: Belgium
+  role: member
+  seat: belgium
+  orig_lang: fr
+  cue_keys:
+  - DESCAMPS
+  - PRESIDENT
+  note: President of the Committee; chairs all 35 meetings (verified from every 'Présidence de' line). Turns cued 'Le PRÉSIDENT'
+    get capacity=chair.
+- id: fernandes
+  name: Raul Fernandes
+  forms_fr:
+  - M. FERNANDES
+  forms_en:
+  - M. FERNANDES
+  state: Brazil
+  role: member
+  seat: brazil
+  orig_lang: fr
+  cue_keys:
+  - FERNANDES
+  note: Attends from meeting 9 (25 June); meeting 10 only its last part.
+- id: hagerup
+  name: Francis Hagerup
+  forms_fr:
+  - M. HAGERUP
+  forms_en:
+  - M. HAGERUP
+  state: Norway
+  role: member
+  seat: norway
+  orig_lang: fr
+  cue_keys:
+  - HAGERUP
+- id: lapradelle
+  name: Albert de Geouffre de Lapradelle
+  forms_fr:
+  - M. DE LAPRADELLE
+  forms_en:
+  - M. DE LAPRADELLE
+  state: France
+  role: member
+  seat: france
+  orig_lang: fr
+  cue_keys:
+  - LAPRADELLE
+  note: Absent from meetings 11 and 12.
+- id: loder
+  name: Bernard C. J. Loder
+  forms_fr:
+  - M. LODER
+  forms_en:
+  - M. LODER
+  state: Netherlands
+  role: member
+  seat: netherlands
+  orig_lang: fr
+  cue_keys:
+  - LODER
+  note: Vice-President (elected at the secret meeting before meeting 1); never presides in the minutes.
+- id: phillimore
+  name: Lord Phillimore
+  forms_fr:
+  - LORD PHILLIMORE
+  forms_en:
+  - LORD PHILLIMORE
+  state: United Kingdom
+  role: member
+  seat: uk
+  orig_lang: fr
+  cue_keys:
+  - PHILLIMORE
+- id: ricci-busatti
+  name: Arturo Ricci-Busatti
+  forms_fr:
+  - M. RICCI-BUSATTI
+  forms_en:
+  - M. RICCI-BUSATTI
+  state: Italy
+  role: member
+  seat: italy
+  orig_lang: fr
+  cue_keys:
+  - RICCI-BUSATTI
+  - RICCI BUSATTI
+- id: root
+  name: Elihu Root
+  forms_fr:
+  - Mr. ROOT
+  forms_en:
+  - Mr. ROOT
+  state: United States
+  role: member
+  seat: usa
+  orig_lang: en
+  cue_keys:
+  - ROOT
+  note: 'Spoke English: the English text is the original for his speeches and remarks (Preface, PDF 10).'
+- id: scott
+  name: James Brown Scott
+  forms_fr:
+  - Mr. SCOTT
+  forms_en:
+  - Mr. SCOTT
+  - Dr. SCOTT
+  state: United States
+  role: adviser
+  seat: null
+  orig_lang: en
+  cue_keys:
+  - SCOTT
+  note: Legal adviser to Root; present meetings 2–34.
+- id: anzilotti
+  name: Dionisio Anzilotti
+  forms_fr:
+  - M. ANZILOTTI
+  forms_en:
+  - M. ANZILOTTI
+  state: Italy
+  role: secretariat
+  seat: null
+  orig_lang: fr
+  cue_keys:
+  - ANZILOTTI
+  note: Secretary-General of the Committee.
+- id: hammarskjold
+  name: Åke Hammarskjöld
+  forms_fr:
+  - M. HAMMARSKJÖLD
+  forms_en:
+  - M. HAMMARSKJÖLD
+  state: Sweden
+  role: secretariat
+  seat: null
+  orig_lang: fr
+  cue_keys:
+  - HAMMARSKJOLD
+  note: Deputy to the Secretary-General.
+- id: bourgeois
+  name: Léon Bourgeois
+  forms_fr:
+  - M. LÉON BOURGEOIS
+  forms_en:
+  - M. LÉON BOURGEOIS
+  state: France
+  role: guest
+  seat: null
+  orig_lang: fr
+  cue_keys:
+  - BOURGEOIS
+  note: Member of the Council of the League; meeting 1.
+- id: karnebeek
+  name: Jonkheer H. A. van Karnebeek
+  forms_fr:
+  - M. le JONKHEER VAN KARNEBEEK
+  forms_en:
+  - M. le JONKHEER VAN KARNEBEEK
+  state: Netherlands
+  role: guest
+  seat: null
+  orig_lang: fr
+  cue_keys:
+  - KARNEBEEK
+  note: Netherlands Minister of Foreign Affairs; meetings 1 and 35.
+- id: collective
+  name: The Committee (impersonal)
+  forms_fr:
+  - Le Comité
+  - 'On'
+  forms_en:
+  - The Committee
+  state: null
+  role: collective
+  seat: null
+  orig_lang: fr
+  cue_keys: []
+  note: Impersonal decisions ('Cette proposition est mise aux voix et rejetée'). Never a coalition node.
+meetings:
+- n: 1
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - bourgeois
+  - karnebeek
+- n: 2
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 3
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 4
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 5
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 6
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 7
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 8
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 9
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 10
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+  partial:
+    fernandes: present only for the last part of the meeting (presence line, PDF 229)
+- n: 11
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 12
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 13
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 14
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 15
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 16
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 17
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 18
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 19
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 20
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 21
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 22
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 23
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 24
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 25
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 26
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 27
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 28
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 29
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 30
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 31
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 32
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 33
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 34
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - scott
+- n: 35
+  chair: descamps
+  present:
+  - adatci
+  - altamira
+  - descamps
+  - fernandes
+  - hagerup
+  - lapradelle
+  - loder
+  - phillimore
+  - ricci-busatti
+  - root
+  others:
+  - anzilotti
+  - hammarskjold
+  - karnebeek
